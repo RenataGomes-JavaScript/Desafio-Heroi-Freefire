@@ -5,7 +5,8 @@
 Oi, pessoal! 👋  
 
 Esse projeto foi feito por mim como parte do desafio **"Escrevendo as classes de um jogo"** da DIO.  
-Decidi usar o tema **Free Fire**, porque sou fã do jogo 🔥 e achei mais divertido criar os heróis com os personagens que eu jogo.  
+Decidi usar o tema **Free Fire**, porque sou fã do jogo 🔥 e achei mais divertido criar os heróis com os 
+personagens que eu jogo.  
 
 ---
 
